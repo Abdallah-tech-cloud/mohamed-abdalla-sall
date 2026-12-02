@@ -1,0 +1,586 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Mohamed Abdalla SALL, Candidat 2026-2027</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Site de campagne de Mohamed Abdalla SALL, candidat à la présidence du Gouvernement scolaire du Lycée Galandou Diouf, année 2026-2027.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Source+Sans+3:wght@400;500;600;700&display=swap">
+<style>
+/* Mise en page : en-tête collant, héros en deux colonnes (texte + portrait en arche), sections alternées clair / marine,
+   cartes d'engagements en grille, chronologie verticale, galerie défilante. */
+:root{
+  --cyan:#1BA1DC;        /* cyan de la tenue */
+  --cyan-deep:#0A7FB5;   /* cyan contrasté pour boutons et liens */
+  --cyan-wash:#E8F6FC;   /* fond léger */
+  --navy:#0B2559;        /* marine institutionnel */
+  --navy-2:#13306F;
+  --gold:#C9962B;        /* touche diadème, très discrète */
+  --paper:#F6FBFE;
+  --white:#FFFFFF;
+  --ink:#16233F;
+  --muted:#4A5B7A;
+  --line:#D5E5EF;
+  --font-display:"Bricolage Grotesque","Trebuchet MS",system-ui,sans-serif;
+  --font-body:"Source Sans 3","Segoe UI",system-ui,-apple-system,sans-serif;
+  --radius:18px;
+  --shadow:0 10px 30px -12px rgba(11,37,89,.28);
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{
+  margin:0;background:var(--paper);color:var(--ink);
+  font-family:var(--font-body);font-size:18px;line-height:1.65;
+  padding-left:max(16px,env(safe-area-inset-left,0px));
+  padding-right:max(16px,env(safe-area-inset-right,0px));
+  padding-block:0;
+  -webkit-font-smoothing:antialiased;
+}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:60;background:var(--white)}
+img{max-width:100%;display:block}
+h1,h2,h3{font-family:var(--font-display);color:var(--navy);line-height:1.1;margin:0;text-wrap:balance;letter-spacing:-.01em}
+p{margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--navy);color:#fff;padding:10px 16px;border-radius:8px;z-index:100}
+.skip:focus{left:16px}
+
+/* Bandes pleine largeur : le fond s'étend, le contenu reste dans .wrap */
+.band{margin-left:calc(-1 * max(16px,env(safe-area-inset-left,0px)));margin-right:calc(-1 * max(16px,env(safe-area-inset-right,0px)));
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1160px;margin:0 auto}
+section{padding-block:clamp(56px,8vw,104px)}
+.eyebrow{font-size:.8rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--cyan-deep);margin-bottom:14px}
+.sec-title{font-size:clamp(2rem,4.6vw,3.2rem);font-weight:800}
+.lead{font-size:1.15rem;color:var(--muted);max-width:62ch}
+
+/* En-tête */
+.site-header{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{max-width:1160px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;min-width:0}
+.brand img{width:44px;height:44px;border-radius:50%;object-fit:cover;border:2px solid var(--cyan);flex:none}
+.brand span{font-family:var(--font-display);font-weight:800;color:var(--navy);font-size:1.02rem;line-height:1.1;white-space:nowrap}
+.brand small{display:block;font-family:var(--font-body);font-weight:600;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--cyan-deep)}
+.nav-links{display:flex;gap:4px;list-style:none;margin:0;padding:0}
+.nav-links a{display:block;padding:9px 12px;border-radius:999px;text-decoration:none;font-weight:600;font-size:.95rem;color:var(--navy);transition:background .2s,color .2s}
+.nav-links a:hover,.nav-links a.active{background:var(--cyan-wash);color:var(--cyan-deep)}
+.burger{display:none;width:46px;height:46px;border:1px solid var(--line);border-radius:12px;background:#fff;cursor:pointer;align-items:center;justify-content:center;flex:none}
+.burger span,.burger span::before,.burger span::after{display:block;width:20px;height:2px;background:var(--navy);border-radius:2px;position:relative;transition:transform .25s,background .25s}
+.burger span::before,.burger span::after{content:"";position:absolute;left:0}
+.burger span::before{top:-6px}.burger span::after{top:6px}
+.burger[aria-expanded="true"] span{background:transparent}
+.burger[aria-expanded="true"] span::before{transform:translateY(6px) rotate(45deg)}
+.burger[aria-expanded="true"] span::after{transform:translateY(-6px) rotate(-45deg)}
+.mobile-menu{display:none;border-top:1px solid var(--line);background:#fff}
+.mobile-menu ul{list-style:none;margin:0 auto;padding:10px 0 18px;max-width:1160px}
+.mobile-menu a{display:block;padding:14px 4px;text-decoration:none;font-weight:600;font-size:1.05rem;color:var(--navy);border-bottom:1px solid var(--line)}
+.mobile-menu.open{display:block}
+
+/* Héros */
+.hero{background:linear-gradient(160deg,var(--cyan-wash) 0%,#fff 55%,var(--cyan-wash) 100%);padding-block:clamp(40px,6vw,80px) clamp(48px,7vw,96px);overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(28px,5vw,72px);align-items:center}
+.hero-grid>*{min-width:0}
+.badge{display:inline-flex;align-items:center;gap:10px;background:var(--navy);color:#fff;padding:8px 16px;border-radius:999px;font-size:.85rem;font-weight:600;letter-spacing:.02em}
+.badge i{width:8px;height:8px;border-radius:50%;background:var(--gold);display:block}
+.hero h1{font-size:clamp(2.6rem,7.2vw,5.4rem);font-weight:800;margin:22px 0 18px;text-transform:uppercase;letter-spacing:-.02em;line-height:.98}
+.hero h1 em{font-style:normal;color:var(--cyan-deep)}
+.slogan{font-family:var(--font-display);font-weight:500;font-size:clamp(1.25rem,2.6vw,1.75rem);color:var(--navy-2);line-height:1.25;max-width:24ch;border-left:4px solid var(--cyan);padding-left:16px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 26px;border-radius:999px;font-weight:700;font-size:1rem;text-decoration:none;transition:transform .2s,box-shadow .2s,background .2s;border:2px solid transparent;cursor:pointer;font-family:var(--font-body)}
+.btn-primary{background:var(--cyan-deep);color:#fff;box-shadow:0 8px 20px -8px rgba(10,127,181,.7)}
+.btn-primary:hover{background:var(--navy);transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--navy);border-color:var(--navy)}
+.btn-ghost:hover{background:var(--navy);color:#fff;transform:translateY(-2px)}
+.portrait{position:relative;max-width:440px;width:100%;margin-inline:auto}
+.portrait .frame{border-radius:999px 999px 28px 28px;overflow:hidden;aspect-ratio:3/4;background:var(--cyan);box-shadow:var(--shadow);border:6px solid #fff;position:relative;z-index:1}
+.portrait .frame img{width:100%;height:100%;object-fit:cover;object-position:50% 12%}
+.portrait::before{content:"";position:absolute;inset:18px -18px -18px 18px;border-radius:999px 999px 28px 28px;background:var(--cyan);opacity:.35;z-index:0}
+.portrait .tag{position:absolute;z-index:2;left:-10px;bottom:28px;background:#fff;border-radius:14px;padding:10px 16px;box-shadow:var(--shadow);font-weight:700;color:var(--navy);font-size:.9rem;display:flex;gap:10px;align-items:center}
+.portrait .tag img{width:34px;height:34px;border-radius:50%;object-fit:cover}
+@keyframes rise{from{transform:translateY(18px)}to{transform:none}}
+.hero .copy>*,.portrait{animation:rise .8s cubic-bezier(.2,.7,.2,1) both}
+.hero .copy>*:nth-child(2){animation-delay:.08s}.hero .copy>*:nth-child(3){animation-delay:.16s}.hero .copy>*:nth-child(4){animation-delay:.24s}
+.portrait{animation-delay:.15s}
+
+/* Qui suis-je */
+.about-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(28px,5vw,72px);align-items:center}
+.about-grid>*{min-width:0}
+.about-emblem{background:var(--cyan);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);max-width:420px;margin-inline:auto;width:100%}
+.about-emblem img{width:100%;aspect-ratio:6/5;object-fit:cover}
+.about-emblem figcaption{background:var(--navy);color:#fff;padding:12px 18px;font-size:.9rem;font-weight:600;letter-spacing:.04em}
+.about-text p+p{margin-top:16px}
+.about-text .sec-title{margin-bottom:22px}
+.pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.pills span{background:var(--cyan-wash);color:var(--navy);border:1px solid var(--line);padding:8px 16px;border-radius:999px;font-weight:600;font-size:.95rem}
+
+/* Vision (bande marine) */
+.vision{background:var(--navy);color:#fff;position:relative;overflow:hidden}
+.vision::after{content:"";position:absolute;right:-120px;top:-120px;width:380px;height:380px;border-radius:50%;background:radial-gradient(circle,rgba(27,161,220,.45),transparent 70%)}
+.vision .wrap{position:relative;z-index:1}
+.vision .sec-title{color:#fff}
+.vision .eyebrow{color:#7DD3F5}
+.vision .lead{color:#C9DAF3}
+.vision-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:40px}
+.vision-grid>*{min-width:0}
+.vcard{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:var(--radius);padding:24px;transition:transform .25s,background .25s}
+.vcard:hover{transform:translateY(-4px);background:rgba(255,255,255,.12)}
+.vcard svg{width:34px;height:34px;color:#7DD3F5;margin-bottom:14px}
+.vcard h3{color:#fff;font-size:1.25rem;margin-bottom:8px}
+.vcard p{color:#C9DAF3;font-size:1rem;line-height:1.55}
+
+/* Engagements */
+.head{margin-bottom:44px}
+.cards{display:grid;grid-template-columns:repeat(6,1fr);gap:20px}
+.cards>*{min-width:0}
+.card{grid-column:span 2;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:28px;box-shadow:0 2px 0 rgba(11,37,89,.04);transition:transform .25s,box-shadow .25s,border-color .25s;display:flex;flex-direction:column;gap:14px}
+.card:nth-child(4){grid-column:2 / span 2}.card:nth-child(5){grid-column:4 / span 2}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--cyan)}
+.card-top{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.ico{width:56px;height:56px;border-radius:16px;background:var(--cyan-wash);color:var(--cyan-deep);display:grid;place-items:center;flex:none;transition:background .25s,color .25s}
+.ico svg{width:30px;height:30px}
+.card:hover .ico{background:var(--cyan-deep);color:#fff}
+.card .num{font-family:var(--font-display);font-weight:800;font-size:.9rem;color:var(--gold);letter-spacing:.1em}
+.card h3{font-size:1.4rem}
+.goal{font-weight:700;color:var(--cyan-deep);font-size:.95rem}
+.card p.desc{color:var(--muted);font-size:1rem;line-height:1.55}
+.toggle{margin-top:auto;display:flex;align-items:center;justify-content:space-between;width:100%;background:none;border:0;border-top:1px solid var(--line);padding:14px 0 0;font:inherit;font-weight:700;color:var(--navy);cursor:pointer;text-align:left}
+.toggle svg{width:20px;height:20px;transition:transform .25s;flex:none}
+.toggle[aria-expanded="true"] svg{transform:rotate(180deg)}
+.actions{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.actions[hidden]{display:none!important}
+.actions li{position:relative;padding-left:26px;font-size:1rem;line-height:1.5;color:var(--ink)}
+.actions li::before{content:"";position:absolute;left:2px;top:.5em;width:12px;height:7px;border-left:3px solid var(--cyan);border-bottom:3px solid var(--cyan);transform:rotate(-45deg)}
+
+/* Plan d'action */
+.plan{background:#fff;border-block:1px solid var(--line)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;counter-reset:s;list-style:none;margin:0;padding:0}
+.steps>*{min-width:0}
+.steps li{counter-increment:s;background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:24px;position:relative;transition:transform .25s,border-color .25s}
+.steps li:hover{transform:translateY(-3px);border-color:var(--cyan)}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:var(--navy);color:#fff;font-family:var(--font-display);font-weight:800;margin-bottom:14px}
+.steps h3{font-size:1.2rem;margin-bottom:6px}
+.steps p{color:var(--muted);font-size:1rem;line-height:1.55}
+.timeline-box{margin-top:60px}
+.timeline-box h3{font-size:1.7rem;margin-bottom:8px}
+.timeline-box .note{color:var(--muted);font-size:.98rem;margin-bottom:30px}
+.tl{list-style:none;margin:0;padding:0 0 0 30px;position:relative;display:grid;gap:22px}
+.tl::before{content:"";position:absolute;left:9px;top:8px;bottom:8px;width:3px;background:linear-gradient(var(--cyan),var(--navy));border-radius:3px}
+.tl li{position:relative;background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:20px 24px}
+.tl li::before{content:"";position:absolute;left:-30px;top:26px;width:21px;height:21px;border-radius:50%;background:#fff;border:5px solid var(--cyan-deep)}
+.tl .phase{font-size:.78rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--cyan-deep)}
+.tl h4{font-family:var(--font-display);color:var(--navy);font-size:1.25rem;margin:4px 0 6px}
+.tl p{color:var(--muted);font-size:1rem;line-height:1.55}
+
+/* Valeurs */
+.values{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.values>*{min-width:0}
+.value{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px;transition:transform .25s,background .25s,color .25s}
+.value h3{font-size:1.25rem;margin-bottom:6px;transition:color .25s}
+.value p{font-size:.98rem;color:var(--muted);line-height:1.5;transition:color .25s}
+.value:hover{background:var(--navy);transform:translateY(-4px)}
+.value:hover h3{color:#fff}.value:hover p{color:#C9DAF3}
+.value:last-child{grid-column:span 1}
+.value .dot{width:12px;height:12px;border-radius:50%;background:var(--cyan);margin-bottom:14px}
+.value:nth-child(3n) .dot{background:var(--gold)}
+
+/* Galerie */
+.gallery-sec{background:var(--cyan-wash)}
+.g-head{display:flex;align-items:end;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.g-ctrl{display:none;gap:10px}
+.g-ctrl button{width:48px;height:48px;border-radius:50%;border:2px solid var(--navy);background:#fff;color:var(--navy);cursor:pointer;display:grid;place-items:center;transition:background .2s,color .2s}
+.g-ctrl button:hover{background:var(--navy);color:#fff}
+.g-ctrl svg{width:20px;height:20px}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:36px}
+.gallery>*{min-width:0}
+.gallery figure{margin:0;background:#fff;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);transition:transform .3s}
+.gallery figure:hover{transform:translateY(-6px)}
+.gallery img{width:100%;aspect-ratio:2/3;object-fit:cover;background:var(--cyan)}
+.gallery figcaption{padding:14px 18px;font-weight:600;color:var(--navy);font-size:.98rem}
+
+/* Message */
+.message{background:linear-gradient(150deg,var(--navy) 0%,var(--navy-2) 55%,#0F5E93 100%);color:#fff;position:relative;overflow:hidden}
+.msg-grid{display:grid;grid-template-columns:.7fr 1.3fr;gap:clamp(28px,5vw,64px);align-items:center}
+.msg-grid>*{min-width:0}
+.msg-photo{max-width:340px;width:100%;margin-inline:auto;border-radius:var(--radius);overflow:hidden;border:5px solid rgba(255,255,255,.9);box-shadow:0 20px 40px -18px rgba(0,0,0,.55)}
+.msg-photo img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:50% 14%}
+.message .eyebrow{color:#7DD3F5}
+.message .sec-title{color:#fff;margin-bottom:24px}
+.message p{color:#E3EEFB;font-size:1.12rem}
+.message p+p{margin-top:16px}
+.message .sign{margin-top:28px;font-family:var(--font-display);font-weight:700;color:#fff;font-size:1.25rem}
+.message .sign small{display:block;font-family:var(--font-body);font-weight:500;color:#9FC0E6;font-size:.95rem}
+.message .btn-primary{background:#fff;color:var(--navy);margin-top:26px;box-shadow:none}
+.message .btn-primary:hover{background:var(--cyan);color:#fff}
+
+/* Pied de page */
+footer{background:#071A40;color:#C9DAF3;padding-block:48px 36px;text-align:center}
+footer img{width:72px;height:72px;border-radius:50%;object-fit:cover;margin:0 auto 14px;border:3px solid var(--cyan)}
+footer .name{font-family:var(--font-display);font-size:1.5rem;font-weight:800;color:#fff}
+footer p{font-size:1rem;line-height:1.7}
+footer .motto{margin-top:18px;font-family:var(--font-display);font-style:normal;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);font-size:.95rem}
+
+/* Adaptation */
+@media (max-width:1020px){
+  .vision-grid{grid-template-columns:repeat(2,1fr)}
+  .values{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .cards{grid-template-columns:repeat(2,1fr)}
+  .card,.card:nth-child(4),.card:nth-child(5){grid-column:auto}
+  .card:nth-child(5){grid-column:1 / -1}
+}
+@media (max-width:900px){
+  .nav-links{display:none}
+  .burger{display:flex}
+  .hero-grid,.about-grid,.msg-grid{grid-template-columns:1fr}
+  .portrait{max-width:360px;order:-1}
+  .portrait .tag{left:0}
+  .hero h1{margin-top:18px}
+  .gallery{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:16px;padding-bottom:14px;scrollbar-width:thin}
+  .gallery figure{flex:0 0 min(78%,320px);scroll-snap-align:center}
+  .g-ctrl{display:flex}
+}
+@media (max-width:640px){
+  body{font-size:17px}
+  .brand span{font-size:.95rem}
+  .vision-grid,.values,.steps,.cards{grid-template-columns:1fr}
+  .card:nth-child(5){grid-column:auto}
+  .hero-actions .btn{width:100%;justify-content:center}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+}
+</style>
+
+<a class="skip" href="#contenu">Aller au contenu</a>
+
+<header class="site-header band">
+  <div class="nav">
+    <a class="brand" href="#accueil" aria-label="Mohamed Abdalla SALL, retour à l'accueil">
+      <img src="img/emblem.jpg" alt="Emblème du Lycée Galandou Diouf">
+      <span>Mohamed Abdalla SALL<small>Candidat 2026-2027</small></span>
+    </a>
+    <nav aria-label="Navigation principale">
+      <ul class="nav-links">
+        <li><a href="#qui-suis-je">Qui suis-je</a></li>
+        <li><a href="#vision">Vision</a></li>
+        <li><a href="#engagements">Engagements</a></li>
+        <li><a href="#plan">Plan d'action</a></li>
+        <li><a href="#valeurs">Valeurs</a></li>
+        <li><a href="#galerie">Galerie</a></li>
+        <li><a href="#message">Message</a></li>
+      </ul>
+    </nav>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="mobile-menu" aria-label="Ouvrir le menu"><span></span></button>
+  </div>
+  <div class="mobile-menu" id="mobile-menu">
+    <ul>
+      <li><a href="#qui-suis-je">Qui suis-je ?</a></li>
+      <li><a href="#vision">Ma vision</a></li>
+      <li><a href="#engagements">Mes engagements</a></li>
+      <li><a href="#plan">Mon plan d'action</a></li>
+      <li><a href="#valeurs">Mes valeurs</a></li>
+      <li><a href="#galerie">Galerie</a></li>
+      <li><a href="#message">Message aux élèves</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="contenu">
+
+<!-- ACCUEIL -->
+<section class="hero band" id="accueil">
+  <div class="wrap hero-grid">
+    <div class="copy">
+      <span class="badge"><i></i>Lycée Galandou Diouf</span>
+      <h1>Mohamed Abdalla <em>Sall</em></h1>
+      <p class="badge" style="background:var(--cyan-wash);color:var(--navy);border:1px solid var(--line);margin-bottom:22px">Candidat à la présidence du Gouvernement scolaire – 2026-2027</p>
+      <p class="slogan">Un esprit sain dans un environnement scolaire sain</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#engagements">Découvrir mon programme</a>
+        <a class="btn btn-ghost" href="#vision">Ma vision pour le lycée</a>
+      </div>
+    </div>
+    <div class="portrait">
+      <div class="frame"><img src="img/polo-court.jpg" alt="Portrait de Mohamed Abdalla SALL en polo bleu du Lycée Galandou Diouf" width="900" height="1350" fetchpriority="high"></div>
+      <div class="tag"><img src="img/emblem.jpg" alt=""><span>Labeur · Gemme · Diadème</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- QUI SUIS-JE -->
+<section id="qui-suis-je" class="band">
+  <div class="wrap about-grid">
+    <figure class="about-emblem" style="margin:0">
+      <img src="img/emblem.jpg" alt="Emblème brodé du Lycée Galandou Diouf avec la couronne, le livre ouvert et la devise Labeur Gemme Diadème" loading="lazy">
+      <figcaption>Lycée Galandou Diouf</figcaption>
+    </figure>
+    <div class="about-text">
+      <p class="eyebrow">Qui suis-je ?</p>
+      <h2 class="sec-title">Un élève au service de tous les élèves</h2>
+      <p>Je m'appelle Mohamed Abdalla SALL et je suis candidat à la présidence du Gouvernement scolaire du Lycée Galandou Diouf pour l'année scolaire 2026-2027.</p>
+      <p>Je présente ma candidature parce que je suis attaché à mon lycée et à ceux qui y étudient. Je veux que chaque élève se sente entendu, représenté et encouragé à donner le meilleur de lui-même.</p>
+      <p>Si vous me faites confiance, je servirai l'ensemble de la communauté scolaire avec responsabilité, écoute et engagement, en travaillant avec les délégués, les enseignants et l'administration.</p>
+      <div class="pills"><span>Responsabilité</span><span>Écoute</span><span>Engagement</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- VISION -->
+<section id="vision" class="vision band">
+  <div class="wrap">
+    <p class="eyebrow">Ma vision</p>
+    <h2 class="sec-title">Un lycée plus uni, plus vivant, plus ouvert</h2>
+    <p class="lead" style="margin-top:18px">Mon ambition est de contribuer à faire du Lycée Galandou Diouf un établissement où chaque élève trouve sa place et peut s'épanouir, dans un environnement sain, respectueux et stimulant.</p>
+    <div class="vision-grid">
+      <article class="vcard">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg>
+        <h3>Plus dynamique</h3>
+        <p>Une vie scolaire animée par des compétitions, des activités et des projets portés par les élèves.</p>
+      </article>
+      <article class="vcard">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><circle cx="17" cy="9" r="2.6"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M15 14.5c2.8 0 6 1.4 6 5.5"/></svg>
+        <h3>Plus uni</h3>
+        <p>Des classes qui se rencontrent et des élèves qui se respectent, dans le fair-play et la solidarité.</p>
+      </article>
+      <article class="vcard">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5.5C5 4 8.5 4 12 6c3.5-2 7-2 10-.5V19c-3-1.500-6.500-1.500-10 .5-3.500-2-7-2-10-.5z"/><path d="M12 6v13.500"/></svg>
+        <h3>Plus cultivé</h3>
+        <p>Des talents mis en lumière et une diversité culturelle célébrée tout au long de l'année.</p>
+      </article>
+      <article class="vcard">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-4.500-7-10.500A4 4 0 0 1 12 8a4 4 0 0 1 7 2.500C19 16.500 12 21 12 21z"/></svg>
+        <h3>Plus épanouissant</h3>
+        <p>Un cadre où les élèves sont écoutés, accompagnés dans leurs études et respectés dans leurs droits.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ENGAGEMENTS -->
+<section id="engagements" class="band">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow">Mes cinq grands engagements</p>
+      <h2 class="sec-title">Ce que je m'engage à porter</h2>
+      <p class="lead" style="margin-top:16px">Cinq priorités, chacune avec des actions concrètes. Touchez une carte pour afficher ou masquer ses actions.</p>
+    </div>
+    <div class="cards">
+
+      <article class="card">
+        <div class="card-top"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0z"/><path d="M7 6H4v1.500A3 3 0 0 0 7 10.500M17 6h3v1.500a3 3 0 0 1-3 3"/></svg></span><span class="num">ENGAGEMENT 1</span></div>
+        <h3>Valoriser les interclasses</h3>
+        <p class="goal">Objectif : des compétitions qui rassemblent les classes.</p>
+        <p class="desc">Les interclasses sont un moment fort de la vie du lycée. Je veux les redynamiser pour qu'elles renforcent la cohésion entre les élèves.</p>
+        <ul class="actions" id="a1">
+          <li>Redynamiser les compétitions entre les classes.</li>
+          <li>Encourager la cohésion, le fair-play et l'esprit d'équipe.</li>
+          <li>Favoriser un cadre d'organisation calme et respectueux.</li>
+        </ul>
+        <button class="toggle" type="button" aria-expanded="true" aria-controls="a1">Actions concrètes <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+      </article>
+
+      <article class="card">
+        <div class="card-top"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 2.600 5.600 6.100.7-4.500 4.200 1.200 6L12 16.500 6.600 19.500l1.200-6L3.300 9.300l6.100-.7z"/></svg></span><span class="num">ENGAGEMENT 2</span></div>
+        <h3>Valoriser la culture et les talents</h3>
+        <p class="goal">Objectif : donner de la visibilité à chaque talent.</p>
+        <p class="desc">Chaque élève a quelque chose à partager. Je veux que ces talents et cette diversité culturelle soient vus et encouragés au sein du lycée.</p>
+        <ul class="actions" id="a2">
+          <li>Donner davantage de visibilité aux talents des élèves.</li>
+          <li>Encourager les échanges culturels.</li>
+          <li>Promouvoir la diversité culturelle au sein du lycée.</li>
+        </ul>
+        <button class="toggle" type="button" aria-expanded="true" aria-controls="a2">Actions concrètes <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+      </article>
+
+      <article class="card">
+        <div class="card-top"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 2 8l10 5 10-5z"/><path d="M6 10.500V16c0 1.500 2.700 3 6 3s6-1.500 6-3v-5.500"/></svg></span><span class="num">ENGAGEMENT 3</span></div>
+        <h3>Faire revenir les cours de renforcement</h3>
+        <p class="goal">Objectif : accompagner les élèves là où ils en ont besoin.</p>
+        <p class="desc">Je veux proposer le retour des cours de renforcement, en partant des matières que les élèves demandent, et en respectant les possibilités de l'établissement.</p>
+        <ul class="actions" id="a3">
+          <li>Identifier les matières dans lesquelles les élèves souhaitent être accompagnés.</li>
+          <li>Dialoguer avec l'administration et les équipes pédagogiques.</li>
+          <li>Proposer la mise en place de cours de renforcement selon les possibilités de l'établissement.</li>
+        </ul>
+        <button class="toggle" type="button" aria-expanded="true" aria-controls="a3">Actions concrètes <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+      </article>
+
+      <article class="card">
+        <div class="card-top"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 4.500 3.400 8 8 9 4.600-1 8-4.500 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg></span><span class="num">ENGAGEMENT 4</span></div>
+        <h3>Promouvoir le respect des droits des élèves</h3>
+        <p class="goal">Objectif : une voix pour chaque élève, des droits et des devoirs connus.</p>
+        <p class="desc">Je veux que les élèves soient écoutés et que le dialogue avec l'administration soit simple, respectueux et régulier.</p>
+        <ul class="actions" id="a4">
+          <li>Encourager l'écoute des élèves.</li>
+          <li>Favoriser le dialogue entre élèves et administration.</li>
+          <li>Sensibiliser au respect des droits et des devoirs.</li>
+          <li>Faire remonter les préoccupations des élèves aux interlocuteurs compétents.</li>
+        </ul>
+        <button class="toggle" type="button" aria-expanded="true" aria-controls="a4">Actions concrètes <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+      </article>
+
+      <article class="card">
+        <div class="card-top"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.500 2.700 3.800 5.700 3.800 9S14.500 18.300 12 21c-2.500-2.700-3.800-5.700-3.800-9S9.500 5.700 12 3z"/></svg></span><span class="num">ENGAGEMENT 5</span></div>
+        <h3>Organiser des journées culturelles</h3>
+        <p class="goal">Objectif : des moments de partage entre toutes les cultures du lycée.</p>
+        <p class="desc">Des journées dédiées pour faire connaître nos cultures et nos traditions, et passer ensemble des moments de convivialité.</p>
+        <ul class="actions" id="a5">
+          <li>Mettre en valeur les cultures et les traditions.</li>
+          <li>Encourager les expositions, les prestations artistiques et les échanges.</li>
+          <li>Créer des moments de partage et de convivialité.</li>
+        </ul>
+        <button class="toggle" type="button" aria-expanded="true" aria-controls="a5">Actions concrètes <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- PLAN D'ACTION -->
+<section id="plan" class="plan band">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow">Mon plan d'action</p>
+      <h2 class="sec-title">De l'idée à la réalisation, étape par étape</h2>
+      <p class="lead" style="margin-top:16px">Chaque projet suit la même démarche : on écoute d'abord, on propose ensuite, et on n'agit qu'avec l'accord de l'administration.</p>
+    </div>
+    <ol class="steps">
+      <li><h3>Consultation des délégués de classe</h3><p>Recueillir l'avis de chaque classe par l'intermédiaire de ses délégués.</p></li>
+      <li><h3>Identification des besoins des élèves</h3><p>Repérer ce qui manque et ce que les élèves attendent en priorité.</p></li>
+      <li><h3>Élaboration des projets</h3><p>Transformer ces besoins en projets clairs et réalistes.</p></li>
+      <li><h3>Présentation à l'administration</h3><p>Présenter les projets à l'administration pour échanger et ajuster.</p></li>
+      <li><h3>Mise en œuvre après autorisation</h3><p>Lancer les activités une fois l'autorisation obtenue.</p></li>
+      <li><h3>Suivi et évaluation des activités</h3><p>Mesurer ce qui a fonctionné et améliorer la suite.</p></li>
+    </ol>
+
+    <div class="timeline-box">
+      <h3>Chronologie prévisionnelle du mandat 2026-2027</h3>
+      <p class="note">Cette chronologie est indicative. Le calendrier précis sera fixé avec l'administration et selon le calendrier scolaire.</p>
+      <ol class="tl">
+        <li><span class="phase">Dès la prise de fonction</span><h4>Écouter et s'organiser</h4><p>Rencontrer les délégués de classe, recueillir les attentes des élèves et préparer le travail avec l'administration.</p></li>
+        <li><span class="phase">Début de mandat</span><h4>Construire les projets</h4><p>Élaborer les projets liés aux cinq engagements et les présenter à l'administration.</p></li>
+        <li><span class="phase">Milieu de mandat</span><h4>Réaliser</h4><p>Mettre en œuvre les activités autorisées : interclasses, journées culturelles, mise en valeur des talents, cours de renforcement selon les possibilités.</p></li>
+        <li><span class="phase">Fin de mandat</span><h4>Évaluer et transmettre</h4><p>Faire le bilan avec les élèves et l'administration, et préparer le relais pour la suite.</p></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- VALEURS -->
+<section id="valeurs" class="band">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow">Mes valeurs</p>
+      <h2 class="sec-title">Ce qui guidera mon engagement</h2>
+    </div>
+    <div class="values">
+      <article class="value"><div class="dot"></div><h3>Responsabilité</h3><p>Tenir mes engagements et en répondre devant vous.</p></article>
+      <article class="value"><div class="dot"></div><h3>Écoute</h3><p>Entendre chaque élève avant de décider.</p></article>
+      <article class="value"><div class="dot"></div><h3>Respect</h3><p>Respecter chacun, ses idées et ses droits.</p></article>
+      <article class="value"><div class="dot"></div><h3>Transparence</h3><p>Expliquer ce qui est fait et pourquoi.</p></article>
+      <article class="value"><div class="dot"></div><h3>Solidarité</h3><p>Avancer ensemble et s'entraider.</p></article>
+      <article class="value"><div class="dot"></div><h3>Excellence</h3><p>Viser le meilleur pour le lycée et pour les élèves.</p></article>
+      <article class="value"><div class="dot"></div><h3>Esprit d'équipe</h3><p>Travailler avec les délégués, les enseignants et l'administration.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- GALERIE -->
+<section id="galerie" class="gallery-sec band">
+  <div class="wrap">
+    <div class="g-head">
+      <div>
+        <p class="eyebrow">Galerie</p>
+        <h2 class="sec-title">Fier de porter les couleurs du lycée</h2>
+      </div>
+      <div class="g-ctrl">
+        <button type="button" id="gprev" aria-label="Photo précédente"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>
+        <button type="button" id="gnext" aria-label="Photo suivante"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
+      </div>
+    </div>
+    <div class="gallery" id="gallery" tabindex="0" aria-label="Galerie de photographies">
+      <figure><img src="img/polo-long.jpg" alt="Mohamed Abdalla SALL en polo bleu à manches longues du Lycée Galandou Diouf" loading="lazy"><figcaption>Polo à manches longues</figcaption></figure>
+      <figure><img src="img/survetement.jpg" alt="Mohamed Abdalla SALL en tenue de sport bleu marine du Lycée Galandou Diouf" loading="lazy"><figcaption>Tenue de sport</figcaption></figure>
+      <figure><img src="img/polo-court.jpg" alt="Mohamed Abdalla SALL en polo bleu à manches courtes du Lycée Galandou Diouf" loading="lazy"><figcaption>Polo à manches courtes</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- MESSAGE AUX ÉLÈVES -->
+<section id="message" class="message band">
+  <div class="wrap msg-grid">
+    <div class="msg-photo"><img src="img/polo-long.jpg" alt="Portrait de Mohamed Abdalla SALL" loading="lazy"></div>
+    <div>
+      <p class="eyebrow">Message aux élèves</p>
+      <h2 class="sec-title">Ce lycée est le nôtre</h2>
+      <p>Chers camarades, ma candidature n'est pas celle d'un seul élève. Elle est un engagement au service de toute la communauté scolaire : les élèves de chaque classe, les enseignants et l'administration.</p>
+      <p>Je ne vous promets pas que tout sera simple. Je vous promets d'écouter, de dialoguer et de travailler sérieusement pour que chaque projet soit présenté, discuté et suivi avec respect.</p>
+      <p>Un esprit sain dans un environnement scolaire sain : c'est ce que je veux construire avec vous. Votre voix compte, votre idée compte, votre présence compte.</p>
+      <p class="sign">Mohamed Abdalla SALL<small>Candidat à la présidence du Gouvernement scolaire</small></p>
+      <a class="btn btn-primary" href="#engagements">Revoir mes engagements</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="band">
+  <div class="wrap">
+    <img src="img/emblem.jpg" alt="Emblème du Lycée Galandou Diouf">
+    <p class="name">Mohamed Abdalla SALL</p>
+    <p>Candidat à la présidence du Gouvernement scolaire</p>
+    <p>Lycée Galandou Diouf</p>
+    <p>Année scolaire 2026-2027</p>
+    <p class="motto">« Labeur Gemme Diadème »</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var burger=document.getElementById('burger'),menu=document.getElementById('mobile-menu');
+  function setMenu(open){
+    burger.setAttribute('aria-expanded',open?'true':'false');
+    burger.setAttribute('aria-label',open?'Fermer le menu':'Ouvrir le menu');
+    menu.classList.toggle('open',open);
+  }
+  burger.addEventListener('click',function(){setMenu(burger.getAttribute('aria-expanded')!=='true')});
+  menu.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){setMenu(false)})});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')setMenu(false)});
+
+  document.querySelectorAll('.toggle').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var list=document.getElementById(btn.getAttribute('aria-controls'));
+      var open=btn.getAttribute('aria-expanded')==='true';
+      btn.setAttribute('aria-expanded',open?'false':'true');
+      list.hidden=open;
+    });
+  });
+
+  var g=document.getElementById('gallery');
+  function step(d){
+    var f=g.querySelector('figure');if(!f)return;
+    g.scrollBy({left:d*(f.getBoundingClientRect().width+16),behavior:'smooth'});
+  }
+  document.getElementById('gprev').addEventListener('click',function(){step(-1)});
+  document.getElementById('gnext').addEventListener('click',function(){step(1)});
+  g.addEventListener('keydown',function(e){
+    if(e.key==='ArrowRight'){e.preventDefault();step(1)}
+    if(e.key==='ArrowLeft'){e.preventDefault();step(-1)}
+  });
+
+  var links=document.querySelectorAll('.nav-links a'),map={};
+  links.forEach(function(a){map[a.getAttribute('href').slice(1)]=a});
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){
+      es.forEach(function(e){
+        if(e.isIntersecting){links.forEach(function(a){a.classList.remove('active')});
+          var a=map[e.target.id];if(a)a.classList.add('active')}
+      });
+    },{rootMargin:'-45% 0px -50% 0px'});
+    Object.keys(map).forEach(function(id){var s=document.getElementById(id);if(s)io.observe(s)});
+  }
+})();
+</script>
+
+</body></html>
